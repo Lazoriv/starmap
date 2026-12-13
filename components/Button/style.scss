@@ -1,0 +1,21 @@
+.btn {
+    background: linear-gradient(152.72deg, #34C8E8 1.7%, #4E4AF2 114.52%);
+    box-shadow: 0px 30px 60px #1A1F2C;
+    border-radius: 10px;
+    color: #fff;
+    padding: 14px 38px;
+    transition: color 0.3s;
+    &:disabled {
+        background: #bdbdbd;
+        color: #757575;
+        cursor: not-allowed;
+        transform: none;
+    }
+    &:hover {
+        color: black;   
+    }
+
+    &:active {
+        transform: scale(0.98);
+    }
+}

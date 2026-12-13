@@ -1,0 +1,58 @@
+.footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    padding: 12px 15px 18px;
+    margin-top: 24px;
+    background: rgba(36, 44, 59, 0.88);
+    backdrop-filter: blur(14px);
+
+    &__container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+    }
+
+    &__button {
+        width: 100%;
+        min-height: 58px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.7);
+        font: inherit;
+        cursor: pointer;
+        transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+
+        &:hover,
+        &--active {
+            background: linear-gradient(152.72deg, #34C8E8 1.7%, #4E4AF2 114.52%);
+            border-color: transparent;
+            color: #fff;
+        }
+    }
+
+    &__icon {
+        font-size: 18px;
+        line-height: 1;
+    }
+
+    &__label {
+        font-size: 12px;
+        line-height: 1.2;
+    }
+}

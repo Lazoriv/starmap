@@ -1,0 +1,113 @@
+.statistics {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 15px;
+
+    &__panel {
+        position: relative;
+        padding: 20px;
+        border-radius: 8px;
+        background: linear-gradient(157.91deg, #353F54 0%, #222834 58.47%);
+        box-shadow: 0px -20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    &__eyebrow {
+        margin: 0 0 8px;
+        color: rgba(255, 255, 255, 0.62);
+        font-size: 13px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        min-height: 88px;
+        padding: 14px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.06);
+
+        span {
+            color: rgba(255, 255, 255, 0.62);
+            font-size: 13px;
+        }
+
+        strong {
+            font-size: 26px;
+        }
+    }
+
+    &__summary {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px;
+        margin-bottom: 12px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.06);
+
+        span {
+            color: rgba(255, 255, 255, 0.62);
+        }
+    }
+
+    &__table {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        padding: 12px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.04);
+
+        div:first-child {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        span {
+            color: rgba(255, 255, 255, 0.62);
+            font-size: 13px;
+        }
+
+        &--active {
+            border-color: #37B6E9;
+        }
+    }
+
+    &__mistakes {
+        flex-shrink: 0;
+        font-weight: 700;
+        text-align: right;
+    }
+}
+
+@media (max-width: 640px) {
+    .statistics__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .statistics__row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .statistics__mistakes {
+        text-align: left;
+    }
+}

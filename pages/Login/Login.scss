@@ -1,0 +1,12 @@
+.login {
+    padding-top: 40px;
+    &__container {
+        max-width: 560px;
+    }
+    &__content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+}

@@ -1,0 +1,30 @@
+.profile {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 15px;
+
+    &__panel {
+        position: relative;
+        padding: 20px;
+        border-radius: 8px;
+        background: linear-gradient(157.91deg, #353F54 0%, #222834 58.47%);
+        box-shadow: 0px -20px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    &__eyebrow {
+        margin: 0 0 8px;
+        color: rgba(255, 255, 255, 0.62);
+        font-size: 13px;
+    }
+
+    &__info {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 0;
+        margin-bottom: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+}
